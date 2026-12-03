@@ -518,7 +518,13 @@ header{border-bottom:3px solid var(--teal2)}
 <div class="page"><div class="wrap"><span class="eyebrow" style="color:#ffd36b">Appointment</span><h1>Book your visit</h1><p>Fill in the details and your request is sent to us on WhatsApp.</p></div></div>
 <div class="sec"><div class="wrap split">
 <form id="f">
-<div class="two"><div><label for="n">Your name</label><input id="n" required></div><div><label for="p">Phone number</label><input id="p" type="tel" required></div></div>
+<div class="two"><div><label for="n">Your name</label><input id="n" required></div><div><label for="p">Phone number</label><input id="p" type="tel" inputmode="numeric"
+  pattern="[0-9]{10}"
+  maxlength="10"
+  minlength="10"
+  placeholder="Enter 10-digit mobile number"
+  required
+  oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,10)"></div></div>
 <div class="two"><div><label for="b">Branch</label><select id="b"><option>Kanpur (Kidwai Nagar)</option><option>Sumerpur</option><option>Hamirpur</option></select></div>
 <div><label for="s">Treatment</label><select id="s"><option>Root Canal</option><option>Braces / Orthodontics</option><option>Dental Implants</option><option>Cosmetic Dentistry</option><option>Check-up &amp; Cleaning</option><option>Other</option></select></div></div>
 <div><label for="m">Message (optional)</label><textarea id="m" rows="3"></textarea></div>

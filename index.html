@@ -204,6 +204,46 @@ nav a.l{position:relative}nav a.l::after{content:"";position:absolute;left:14px;
 .lg img{width:88%;height:88%;object-fit:contain;border-radius:50%}
 .logo b{background:none;-webkit-text-fill-color:currentColor}
 .btn:not(.g):not(.w):not(.wo):not(.t){color:#2b1d00}
+.anims{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.acard{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px;box-shadow:var(--sh)}
+.acard svg{width:100%;height:auto;display:block;border-radius:16px}.acard h3{font-size:1.2rem;margin:16px 6px 6px}.acard p{margin:0 6px 6px;color:var(--muted);font-size:.93rem}
+.acard text{font:600 15px Inter,sans-serif;fill:#0f2540;text-anchor:middle}
+.acard .tx{opacity:0}
+@keyframes pf0{0%,16%{opacity:.9}22%,93%{opacity:0}97%,100%{opacity:.9}}
+.p0{animation:pf0 8s infinite}
+@keyframes pf1{0%,21%{opacity:.9}27%,93%{opacity:0}97%,100%{opacity:.9}}
+.p1{animation:pf1 8s infinite}
+@keyframes pf2{0%,26%{opacity:.9}32%,93%{opacity:0}97%,100%{opacity:.9}}
+.p2{animation:pf2 8s infinite}
+@keyframes pf3{0%,31%{opacity:.9}37%,93%{opacity:0}97%,100%{opacity:.9}}
+.p3{animation:pf3 8s infinite}
+@keyframes pf4{0%,36%{opacity:.9}42%,93%{opacity:0}97%,100%{opacity:.9}}
+.p4{animation:pf4 8s infinite}
+@keyframes pf5{0%,41%{opacity:.9}47%,93%{opacity:0}97%,100%{opacity:.9}}
+.p5{animation:pf5 8s infinite}
+@keyframes pf6{0%,46%{opacity:.9}52%,93%{opacity:0}97%,100%{opacity:.9}}
+.p6{animation:pf6 8s infinite}
+.brush{animation:brs 8s ease-in-out infinite;opacity:0}
+@keyframes brs{0%{transform:translate(150px,-50px);opacity:0}6%{opacity:1}10%{transform:translate(0,0)}18%{transform:translate(-26px,7px)}26%{transform:translate(22px,-5px)}34%{transform:translate(-26px,7px)}42%{transform:translate(22px,-5px)}50%{transform:translate(-26px,7px)}56%{transform:translate(0,0);opacity:1}64%{transform:translate(150px,-50px);opacity:1}66%,100%{transform:translate(150px,-50px);opacity:0}}
+.clean{animation:cl 8s ease-in-out infinite;opacity:0}
+@keyframes cl{0%,50%{opacity:0}62%,93%{opacity:1}98%,100%{opacity:0}}
+.bgrp{animation:vis 8s infinite;opacity:0}
+@keyframes vis{0%,10%{opacity:0}14%,56%{opacity:1}60%,100%{opacity:0}}
+.bb{animation:bb 2s ease-in infinite;transform-box:fill-box;transform-origin:center}
+@keyframes bb{0%{opacity:0;transform:translateY(0) scale(.4)}25%{opacity:1}100%{opacity:0;transform:translateY(-30px) scale(1.2)}}
+.sk{fill:#ffb703;animation:sk 8s ease-in-out infinite;opacity:0;transform-box:fill-box;transform-origin:center}
+@keyframes sk{0%,60%{opacity:0;transform:scale(0) rotate(0)}68%{opacity:1;transform:scale(1.3) rotate(40deg)}76%{transform:scale(.9) rotate(80deg)}84%{transform:scale(1.2) rotate(120deg)}92%{opacity:1;transform:scale(1) rotate(160deg)}97%,100%{opacity:0;transform:scale(0) rotate(180deg)}}
+.t1{animation:t1 8s infinite;opacity:1}.t2{animation:t2 8s infinite}.t3{animation:t3 8s infinite}
+@keyframes t1{0%,10%{opacity:1}14%,96%{opacity:0}99%,100%{opacity:1}}
+@keyframes t2{0%,10%{opacity:0}14%,54%{opacity:1}58%,100%{opacity:0}}
+@keyframes t3{0%,58%{opacity:0}64%,92%{opacity:1}96%,100%{opacity:0}}
+.tt{transform-box:fill-box;transform-origin:center;animation:al 8s ease-in-out infinite}
+@keyframes al{0%,14%{transform:translate(var(--x),var(--y)) rotate(var(--r))}56%,92%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--x),var(--y)) rotate(var(--r))}}
+.bk{transform-box:fill-box;transform-origin:center;animation:bk 8s ease-in-out infinite}
+@keyframes bk{0%,6%{transform:scale(0)}14%,92%{transform:scale(1)}98%,100%{transform:scale(0)}}
+.wire{stroke-dasharray:280;animation:wr 8s ease-in-out infinite;stroke-dashoffset:280}
+@keyframes wr{0%,54%{stroke-dashoffset:280}66%,92%{stroke-dashoffset:0}98%,100%{stroke-dashoffset:280}}
+@media (prefers-reduced-motion:reduce){.brush,.bgrp,.t1,.t2,.p0,.p1,.p2,.p3,.p4,.p5,.p6{display:none}.clean,.acard .t3,.sk,.bk{opacity:1}.wire{stroke-dashoffset:0}.tt{transform:none}}
 </style>
 </head>
 <body>
@@ -275,6 +315,23 @@ nav a.l{position:relative}nav a.l::after{content:"";position:absolute;left:14px;
 <div class="step"><h3>Follow-up</h3><p>Review visits and aftercare advice.</p></div>
 </div></div></div>
 
+<div class="sec"><div class="wrap">
+<div class="sh c"><span class="eyebrow">See it in action</span><h2>Smile care, in motion</h2><p>A quick look at what happens during a cleaning and during braces treatment.</p></div>
+<div class="anims"><div class="acard"><svg viewBox="0 0 360 240" role="img" aria-label="Animation: a toothbrush removes plaque and the tooth becomes clean and sparkling"><defs><linearGradient id="bgA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6df"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+<rect width="360" height="240" fill="url(#bgA)"/>
+<g transform="translate(108,24) scale(5.8)"><use href="#tooth" width="24" height="24" fill="#ecd68f" stroke="#0f2540" stroke-width=".4"/><circle class="p0" cx="8" cy="7" r="1.2" fill="#b88a1a"/><circle class="p1" cx="15" cy="6.5" r="1.4" fill="#b88a1a"/><circle class="p2" cx="11.5" cy="10.5" r="1.3" fill="#b88a1a"/><circle class="p3" cx="7.5" cy="12" r="0.9" fill="#b88a1a"/><circle class="p4" cx="16" cy="12" r="1.0" fill="#b88a1a"/><circle class="p5" cx="8.5" cy="16.5" r="0.8" fill="#b88a1a"/><circle class="p6" cx="15.5" cy="16.5" r="0.8" fill="#b88a1a"/><use class="clean" href="#tooth" width="24" height="24" fill="#fff" stroke="#0f2540" stroke-width=".4"/></g>
+<g class="bgrp"><circle class="bb" style="animation-delay:-0s" cx="128" cy="72" r="7" fill="rgba(255,255,255,.8)" stroke="#6aa0e8" stroke-width="1.6"/><circle class="bb" style="animation-delay:-0.6s" cx="222" cy="62" r="9" fill="rgba(255,255,255,.8)" stroke="#6aa0e8" stroke-width="1.6"/><circle class="bb" style="animation-delay:-1.1s" cx="146" cy="128" r="6" fill="rgba(255,255,255,.8)" stroke="#6aa0e8" stroke-width="1.6"/><circle class="bb" style="animation-delay:-0.3s" cx="212" cy="122" r="8" fill="rgba(255,255,255,.8)" stroke="#6aa0e8" stroke-width="1.6"/><circle class="bb" style="animation-delay:-1.5s" cx="112" cy="104" r="5" fill="rgba(255,255,255,.8)" stroke="#6aa0e8" stroke-width="1.6"/><circle class="bb" style="animation-delay:-0.9s" cx="246" cy="98" r="6" fill="rgba(255,255,255,.8)" stroke="#6aa0e8" stroke-width="1.6"/></g>
+<g transform="translate(172,100)"><g class="brush"><g transform="rotate(-35)"><rect x="14" y="-7" width="112" height="14" rx="7" fill="#0f2540"/><rect x="-36" y="-11" width="54" height="22" rx="7" fill="#ffb703"/><path d="M-30 11v8M-22 11v8M-14 11v8M-6 11v8M2 11v8M10 11v8" stroke="#5b8bd6" stroke-width="3.2" stroke-linecap="round"/></g></g></g>
+<g transform="translate(108,50)"><path class="sk" style="animation-delay:0s" d="M0-11L3-3 11 0 3 3 0 11-3 3-11 0-3-3Z"/></g><g transform="translate(252,58)"><path class="sk" style="animation-delay:0.15s" d="M0-11L3-3 11 0 3 3 0 11-3 3-11 0-3-3Z"/></g><g transform="translate(240,150)"><path class="sk" style="animation-delay:0.3s" d="M0-11L3-3 11 0 3 3 0 11-3 3-11 0-3-3Z"/></g><g transform="translate(118,146)"><path class="sk" style="animation-delay:0.45s" d="M0-11L3-3 11 0 3 3 0 11-3 3-11 0-3-3Z"/></g>
+<text class="tx t1" x="180" y="214">Plaque &amp; stains build up</text><text class="tx t2" x="180" y="214">Brushing &amp; cleaning…</text><text class="tx t3" x="180" y="214">Clean &amp; sparkling!</text></svg><h3>Cleaning &amp; plaque removal</h3><p>Plaque and stains are brushed away, leaving a fresh, clean tooth.</p></div>
+<div class="acard"><svg viewBox="0 0 360 240" role="img" aria-label="Animation: braces gently move crooked teeth into a straight line"><defs><linearGradient id="bgB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6df"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+<rect width="360" height="240" fill="url(#bgB)"/>
+<path d="M0 44H360V84Q180 104 0 84Z" fill="#f4a6ad"/>
+<g transform="translate(28,72)"><g class="tt" style="--r:-16deg;--x:-8px;--y:16px"><path d="M0 14Q0 0 14 0H42Q56 0 56 14V50Q56 62 44 62H12Q0 62 0 50Z" fill="#fff" stroke="#0f2540" stroke-width="2.6"/><rect class="bk" x="23" y="24" width="11" height="11" rx="2.5" fill="#ffb703" stroke="#0f2540" stroke-width="1.4"/></g></g><g transform="translate(88,72)"><g class="tt" style="--r:10deg;--x:6px;--y:-6px"><path d="M0 14Q0 0 14 0H42Q56 0 56 14V50Q56 62 44 62H12Q0 62 0 50Z" fill="#fff" stroke="#0f2540" stroke-width="2.6"/><rect class="bk" x="23" y="24" width="11" height="11" rx="2.5" fill="#ffb703" stroke="#0f2540" stroke-width="1.4"/></g></g><g transform="translate(148,72)"><g class="tt" style="--r:-8deg;--x:-4px;--y:12px"><path d="M0 14Q0 0 14 0H42Q56 0 56 14V50Q56 62 44 62H12Q0 62 0 50Z" fill="#fff" stroke="#0f2540" stroke-width="2.6"/><rect class="bk" x="23" y="24" width="11" height="11" rx="2.5" fill="#ffb703" stroke="#0f2540" stroke-width="1.4"/></g></g><g transform="translate(208,72)"><g class="tt" style="--r:14deg;--x:8px;--y:-10px"><path d="M0 14Q0 0 14 0H42Q56 0 56 14V50Q56 62 44 62H12Q0 62 0 50Z" fill="#fff" stroke="#0f2540" stroke-width="2.6"/><rect class="bk" x="23" y="24" width="11" height="11" rx="2.5" fill="#ffb703" stroke="#0f2540" stroke-width="1.4"/></g></g><g transform="translate(268,72)"><g class="tt" style="--r:-12deg;--x:-6px;--y:14px"><path d="M0 14Q0 0 14 0H42Q56 0 56 14V50Q56 62 44 62H12Q0 62 0 50Z" fill="#fff" stroke="#0f2540" stroke-width="2.6"/><rect class="bk" x="23" y="24" width="11" height="11" rx="2.5" fill="#ffb703" stroke="#0f2540" stroke-width="1.4"/></g></g>
+<path class="wire" d="M50 107H310" stroke="#0f2540" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+<g transform="translate(24,58)"><path class="sk" style="animation-delay:0s" d="M0-11L3-3 11 0 3 3 0 11-3 3-11 0-3-3Z"/></g><g transform="translate(336,60)"><path class="sk" style="animation-delay:0.2s" d="M0-11L3-3 11 0 3 3 0 11-3 3-11 0-3-3Z"/></g><g transform="translate(180,34)"><path class="sk" style="animation-delay:0.4s" d="M0-11L3-3 11 0 3 3 0 11-3 3-11 0-3-3Z"/></g>
+<text class="tx t1" x="180" y="214">Crooked, crowded teeth</text><text class="tx t2" x="180" y="214">Braces gently guide them…</text><text class="tx t3" x="180" y="214">A straight, confident smile!</text></svg><h3>Braces &amp; alignment</h3><p>Brackets and a wire gently guide crooked teeth into place.</p></div></div>
+</div></div>
 <div class="sec prom"><div class="wrap">
 <div class="sh c"><span class="eyebrow" style="color:#ffd36b">Our Promise</span><h2 style="color:#fff">Care that puts you first</h2><p style="color:#cfe0ff">What you can expect every time you visit Meher Dental Care.</p></div>
 <div class="grid">
@@ -382,7 +439,7 @@ function route(){
 }
 window.addEventListener('hashchange',route);route();
 var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12}):null;
-document.querySelectorAll('.card,.stat,.step,.sh,.panel,.glass,.bchip,.emg,details,.cta,form').forEach(function(el){if(io){el.classList.add('rv');io.observe(el);}});
+document.querySelectorAll('.card,.stat,.step,.sh,.panel,.glass,.bchip,.emg,details,.cta,form,.acard').forEach(function(el){if(io){el.classList.add('rv');io.observe(el);}});
 document.getElementById('mb').onclick=function(){nav.classList.toggle('open');};
 document.getElementById('f').addEventListener('submit',function(e){
   e.preventDefault();
